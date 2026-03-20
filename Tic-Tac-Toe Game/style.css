@@ -1,0 +1,35 @@
+* {
+  box-sixing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.main {
+  display: flex;  
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.game {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.square {
+  height: 40px;
+  width: 40px;
+}
+
+#reset {
+  height: 25px;
+  width: 70px;
+  margin: 15px;
+}
